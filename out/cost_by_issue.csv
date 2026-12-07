@@ -1,0 +1,8 @@
+issue_type,work_orders,pct_of_tickets,cost_musd,pct_of_cost,revenue_lost_musd
+Inverter Fault,99988,20.0,332.3,36.8,25.5
+Transformer,24420,4.9,227.8,25.2,25.5
+Tracker Failure,68374,13.7,127.9,14.1,4.3
+String Fault,78230,15.6,89.4,9.9,4.8
+Soiling/Cleaning,121945,24.4,76.2,8.4,0.9
+Vegetation,58230,11.6,30.3,3.3,0.3
+Comms Outage,48813,9.8,20.3,2.2,0.1

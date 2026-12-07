@@ -1,0 +1,1051 @@
+{
+ "kpis": [
+  {
+   "work_orders": 500000,
+   "cost_musd": 904.1,
+   "mwh_lost": 1363769.0,
+   "revenue_lost_musd": 61.4,
+   "avg_days_to_close": 1.8,
+   "open_tickets": 461.0
+  }
+ ],
+ "cost_by_year": [
+  {
+   "opened_year": 2024,
+   "work_orders": 172026,
+   "cost_musd": 305.0,
+   "revenue_lost_musd": 20.4
+  },
+  {
+   "opened_year": 2025,
+   "work_orders": 171262,
+   "cost_musd": 302.0,
+   "revenue_lost_musd": 20.3
+  },
+  {
+   "opened_year": 2026,
+   "work_orders": 156712,
+   "cost_musd": 297.1,
+   "revenue_lost_musd": 20.6
+  }
+ ],
+ "cost_by_site": [
+  {
+   "site": "Lone Star",
+   "state": "TX",
+   "capacity_mw": 200,
+   "work_orders": 65177,
+   "cost_musd": 127.1,
+   "cost_k_per_mw": 635.6,
+   "pct_of_cost": 14.1
+  },
+  {
+   "site": "Prairie Wind",
+   "state": "OK",
+   "capacity_mw": 180,
+   "work_orders": 57039,
+   "cost_musd": 100.4,
+   "cost_k_per_mw": 557.6,
+   "pct_of_cost": 11.1
+  },
+  {
+   "site": "Desert Sun",
+   "state": "AZ",
+   "capacity_mw": 120,
+   "work_orders": 48730,
+   "cost_musd": 95.0,
+   "cost_k_per_mw": 791.7,
+   "pct_of_cost": 10.5
+  },
+  {
+   "site": "Golden Valley",
+   "state": "CA",
+   "capacity_mw": 150,
+   "work_orders": 52807,
+   "cost_musd": 92.9,
+   "cost_k_per_mw": 619.6,
+   "pct_of_cost": 10.3
+  },
+  {
+   "site": "High Plains",
+   "state": "CO",
+   "capacity_mw": 130,
+   "work_orders": 44393,
+   "cost_musd": 78.5,
+   "cost_k_per_mw": 603.5,
+   "pct_of_cost": 8.7
+  },
+  {
+   "site": "Sunshine Coast",
+   "state": "FL",
+   "capacity_mw": 90,
+   "work_orders": 40855,
+   "cost_musd": 72.6,
+   "cost_k_per_mw": 806.2,
+   "pct_of_cost": 8.0
+  },
+  {
+   "site": "Mesa Ridge",
+   "state": "NV",
+   "capacity_mw": 110,
+   "work_orders": 40807,
+   "cost_musd": 71.6,
+   "cost_k_per_mw": 650.9,
+   "pct_of_cost": 7.9
+  },
+  {
+   "site": "Red Rock",
+   "state": "UT",
+   "capacity_mw": 95,
+   "work_orders": 36636,
+   "cost_musd": 65.2,
+   "cost_k_per_mw": 685.9,
+   "pct_of_cost": 7.2
+  },
+  {
+   "site": "Bayou Solar",
+   "state": "LA",
+   "capacity_mw": 85,
+   "work_orders": 32610,
+   "cost_musd": 57.8,
+   "cost_k_per_mw": 679.7,
+   "pct_of_cost": 6.4
+  },
+  {
+   "site": "Piedmont",
+   "state": "NC",
+   "capacity_mw": 70,
+   "work_orders": 28568,
+   "cost_musd": 50.2,
+   "cost_k_per_mw": 717.4,
+   "pct_of_cost": 5.6
+  },
+  {
+   "site": "Great Lakes",
+   "state": "MI",
+   "capacity_mw": 75,
+   "work_orders": 28147,
+   "cost_musd": 49.9,
+   "cost_k_per_mw": 664.7,
+   "pct_of_cost": 5.5
+  },
+  {
+   "site": "Blue Ridge",
+   "state": "VA",
+   "capacity_mw": 60,
+   "work_orders": 24231,
+   "cost_musd": 43.1,
+   "cost_k_per_mw": 718.4,
+   "pct_of_cost": 4.8
+  }
+ ],
+ "cost_by_issue": [
+  {
+   "issue_type": "Inverter Fault",
+   "work_orders": 99988,
+   "pct_of_tickets": 20.0,
+   "cost_musd": 332.3,
+   "pct_of_cost": 36.8,
+   "revenue_lost_musd": 25.5
+  },
+  {
+   "issue_type": "Transformer",
+   "work_orders": 24420,
+   "pct_of_tickets": 4.9,
+   "cost_musd": 227.8,
+   "pct_of_cost": 25.2,
+   "revenue_lost_musd": 25.5
+  },
+  {
+   "issue_type": "Tracker Failure",
+   "work_orders": 68374,
+   "pct_of_tickets": 13.7,
+   "cost_musd": 127.9,
+   "pct_of_cost": 14.1,
+   "revenue_lost_musd": 4.3
+  },
+  {
+   "issue_type": "String Fault",
+   "work_orders": 78230,
+   "pct_of_tickets": 15.6,
+   "cost_musd": 89.4,
+   "pct_of_cost": 9.9,
+   "revenue_lost_musd": 4.8
+  },
+  {
+   "issue_type": "Soiling/Cleaning",
+   "work_orders": 121945,
+   "pct_of_tickets": 24.4,
+   "cost_musd": 76.2,
+   "pct_of_cost": 8.4,
+   "revenue_lost_musd": 0.9
+  },
+  {
+   "issue_type": "Vegetation",
+   "work_orders": 58230,
+   "pct_of_tickets": 11.6,
+   "cost_musd": 30.3,
+   "pct_of_cost": 3.3,
+   "revenue_lost_musd": 0.3
+  },
+  {
+   "issue_type": "Comms Outage",
+   "work_orders": 48813,
+   "pct_of_tickets": 9.8,
+   "cost_musd": 20.3,
+   "pct_of_cost": 2.2,
+   "revenue_lost_musd": 0.1
+  }
+ ],
+ "quarterly_trend": [
+  {
+   "opened_qtr": "2024-Q1",
+   "work_orders": 42803,
+   "cost_musd": 74.7,
+   "revenue_lost_musd": 4.9
+  },
+  {
+   "opened_qtr": "2024-Q2",
+   "work_orders": 42859,
+   "cost_musd": 76.6,
+   "revenue_lost_musd": 5.2
+  },
+  {
+   "opened_qtr": "2024-Q3",
+   "work_orders": 43391,
+   "cost_musd": 77.4,
+   "revenue_lost_musd": 5.2
+  },
+  {
+   "opened_qtr": "2024-Q4",
+   "work_orders": 42973,
+   "cost_musd": 76.3,
+   "revenue_lost_musd": 5.2
+  },
+  {
+   "opened_qtr": "2025-Q1",
+   "work_orders": 42198,
+   "cost_musd": 74.0,
+   "revenue_lost_musd": 4.9
+  },
+  {
+   "opened_qtr": "2025-Q2",
+   "work_orders": 42610,
+   "cost_musd": 75.0,
+   "revenue_lost_musd": 5.1
+  },
+  {
+   "opened_qtr": "2025-Q3",
+   "work_orders": 43235,
+   "cost_musd": 77.0,
+   "revenue_lost_musd": 5.3
+  },
+  {
+   "opened_qtr": "2025-Q4",
+   "work_orders": 43219,
+   "cost_musd": 76.1,
+   "revenue_lost_musd": 5.1
+  },
+  {
+   "opened_qtr": "2026-Q1",
+   "work_orders": 42622,
+   "cost_musd": 81.3,
+   "revenue_lost_musd": 5.6
+  },
+  {
+   "opened_qtr": "2026-Q2",
+   "work_orders": 42752,
+   "cost_musd": 80.7,
+   "revenue_lost_musd": 5.6
+  },
+  {
+   "opened_qtr": "2026-Q3",
+   "work_orders": 43018,
+   "cost_musd": 81.3,
+   "revenue_lost_musd": 5.7
+  },
+  {
+   "opened_qtr": "2026-Q4",
+   "work_orders": 28320,
+   "cost_musd": 53.7,
+   "revenue_lost_musd": 3.7
+  }
+ ],
+ "inverter_faults_yoy_by_site": [
+  {
+   "site": "Desert Sun",
+   "inv_2025": 2901,
+   "inv_2026": 7142,
+   "pct_change": 146.0
+  },
+  {
+   "site": "Lone Star",
+   "inv_2025": 3940,
+   "inv_2026": 9650,
+   "pct_change": 145.0
+  },
+  {
+   "site": "Piedmont",
+   "inv_2025": 1700,
+   "inv_2026": 1627,
+   "pct_change": -4.0
+  },
+  {
+   "site": "Red Rock",
+   "inv_2025": 2264,
+   "inv_2026": 2125,
+   "pct_change": -6.0
+  },
+  {
+   "site": "Sunshine Coast",
+   "inv_2025": 2551,
+   "inv_2026": 2364,
+   "pct_change": -7.0
+  },
+  {
+   "site": "High Plains",
+   "inv_2025": 2689,
+   "inv_2026": 2509,
+   "pct_change": -7.0
+  },
+  {
+   "site": "Prairie Wind",
+   "inv_2025": 3505,
+   "inv_2026": 3208,
+   "pct_change": -8.0
+  },
+  {
+   "site": "Golden Valley",
+   "inv_2025": 3163,
+   "inv_2026": 2897,
+   "pct_change": -8.0
+  },
+  {
+   "site": "Bayou Solar",
+   "inv_2025": 2024,
+   "inv_2026": 1869,
+   "pct_change": -8.0
+  },
+  {
+   "site": "Great Lakes",
+   "inv_2025": 1734,
+   "inv_2026": 1572,
+   "pct_change": -9.0
+  },
+  {
+   "site": "Blue Ridge",
+   "inv_2025": 1514,
+   "inv_2026": 1372,
+   "pct_change": -9.0
+  },
+  {
+   "site": "Mesa Ridge",
+   "inv_2025": 2562,
+   "inv_2026": 2238,
+   "pct_change": -13.0
+  }
+ ],
+ "crew_speed": [
+  {
+   "crew": "Apex Field Svcs",
+   "work_orders": 99632,
+   "avg_days_to_close": 2.26,
+   "avg_labor_hours": 8.44,
+   "avg_cost": 1810.0
+  },
+  {
+   "crew": "In-house South",
+   "work_orders": 110060,
+   "avg_days_to_close": 1.7,
+   "avg_labor_hours": 8.48,
+   "avg_cost": 1812.0
+  },
+  {
+   "crew": "In-house West",
+   "work_orders": 100139,
+   "avg_days_to_close": 1.69,
+   "avg_labor_hours": 8.47,
+   "avg_cost": 1818.0
+  },
+  {
+   "crew": "SunCare Partners",
+   "work_orders": 80097,
+   "avg_days_to_close": 1.68,
+   "avg_labor_hours": 8.43,
+   "avg_cost": 1801.0
+  },
+  {
+   "crew": "In-house North",
+   "work_orders": 110072,
+   "avg_days_to_close": 1.68,
+   "avg_labor_hours": 8.44,
+   "avg_cost": 1800.0
+  }
+ ],
+ "critical_backlog_by_site": [
+  {
+   "site": "Prairie Wind",
+   "critical_tickets": 4456,
+   "avg_days_to_close": 8.47,
+   "still_open": 24.0
+  },
+  {
+   "site": "Desert Sun",
+   "critical_tickets": 3994,
+   "avg_days_to_close": 3.24,
+   "still_open": 5.0
+  },
+  {
+   "site": "Lone Star",
+   "critical_tickets": 5164,
+   "avg_days_to_close": 3.21,
+   "still_open": 10.0
+  },
+  {
+   "site": "Great Lakes",
+   "critical_tickets": 2303,
+   "avg_days_to_close": 3.07,
+   "still_open": 2.0
+  },
+  {
+   "site": "Mesa Ridge",
+   "critical_tickets": 3248,
+   "avg_days_to_close": 2.99,
+   "still_open": 12.0
+  },
+  {
+   "site": "Bayou Solar",
+   "critical_tickets": 2666,
+   "avg_days_to_close": 2.99,
+   "still_open": 4.0
+  },
+  {
+   "site": "Blue Ridge",
+   "critical_tickets": 1985,
+   "avg_days_to_close": 2.98,
+   "still_open": 8.0
+  },
+  {
+   "site": "Sunshine Coast",
+   "critical_tickets": 3269,
+   "avg_days_to_close": 2.95,
+   "still_open": 4.0
+  },
+  {
+   "site": "High Plains",
+   "critical_tickets": 3614,
+   "avg_days_to_close": 2.95,
+   "still_open": 9.0
+  },
+  {
+   "site": "Golden Valley",
+   "critical_tickets": 4163,
+   "avg_days_to_close": 2.94,
+   "still_open": 7.0
+  },
+  {
+   "site": "Red Rock",
+   "critical_tickets": 2893,
+   "avg_days_to_close": 2.93,
+   "still_open": 5.0
+  },
+  {
+   "site": "Piedmont",
+   "critical_tickets": 2237,
+   "avg_days_to_close": 2.89,
+   "still_open": 9.0
+  }
+ ],
+ "site_issue_matrix": [
+  {
+   "site": "Bayou Solar",
+   "issue_type": "Comms Outage",
+   "cost_musd": 1.32
+  },
+  {
+   "site": "Bayou Solar",
+   "issue_type": "Inverter Fault",
+   "cost_musd": 20.03
+  },
+  {
+   "site": "Bayou Solar",
+   "issue_type": "Soiling/Cleaning",
+   "cost_musd": 5.15
+  },
+  {
+   "site": "Bayou Solar",
+   "issue_type": "String Fault",
+   "cost_musd": 6.11
+  },
+  {
+   "site": "Bayou Solar",
+   "issue_type": "Tracker Failure",
+   "cost_musd": 8.47
+  },
+  {
+   "site": "Bayou Solar",
+   "issue_type": "Transformer",
+   "cost_musd": 14.69
+  },
+  {
+   "site": "Bayou Solar",
+   "issue_type": "Vegetation",
+   "cost_musd": 2.0
+  },
+  {
+   "site": "Blue Ridge",
+   "issue_type": "Comms Outage",
+   "cost_musd": 1.04
+  },
+  {
+   "site": "Blue Ridge",
+   "issue_type": "Inverter Fault",
+   "cost_musd": 14.51
+  },
+  {
+   "site": "Blue Ridge",
+   "issue_type": "Soiling/Cleaning",
+   "cost_musd": 3.72
+  },
+  {
+   "site": "Blue Ridge",
+   "issue_type": "String Fault",
+   "cost_musd": 4.41
+  },
+  {
+   "site": "Blue Ridge",
+   "issue_type": "Tracker Failure",
+   "cost_musd": 6.31
+  },
+  {
+   "site": "Blue Ridge",
+   "issue_type": "Transformer",
+   "cost_musd": 11.62
+  },
+  {
+   "site": "Blue Ridge",
+   "issue_type": "Vegetation",
+   "cost_musd": 1.5
+  },
+  {
+   "site": "Desert Sun",
+   "issue_type": "Comms Outage",
+   "cost_musd": 1.8
+  },
+  {
+   "site": "Desert Sun",
+   "issue_type": "Inverter Fault",
+   "cost_musd": 43.17
+  },
+  {
+   "site": "Desert Sun",
+   "issue_type": "Soiling/Cleaning",
+   "cost_musd": 6.8
+  },
+  {
+   "site": "Desert Sun",
+   "issue_type": "String Fault",
+   "cost_musd": 7.97
+  },
+  {
+   "site": "Desert Sun",
+   "issue_type": "Tracker Failure",
+   "cost_musd": 11.5
+  },
+  {
+   "site": "Desert Sun",
+   "issue_type": "Transformer",
+   "cost_musd": 21.08
+  },
+  {
+   "site": "Desert Sun",
+   "issue_type": "Vegetation",
+   "cost_musd": 2.7
+  },
+  {
+   "site": "Golden Valley",
+   "issue_type": "Comms Outage",
+   "cost_musd": 2.2
+  },
+  {
+   "site": "Golden Valley",
+   "issue_type": "Inverter Fault",
+   "cost_musd": 30.68
+  },
+  {
+   "site": "Golden Valley",
+   "issue_type": "Soiling/Cleaning",
+   "cost_musd": 8.39
+  },
+  {
+   "site": "Golden Valley",
+   "issue_type": "String Fault",
+   "cost_musd": 9.69
+  },
+  {
+   "site": "Golden Valley",
+   "issue_type": "Tracker Failure",
+   "cost_musd": 13.75
+  },
+  {
+   "site": "Golden Valley",
+   "issue_type": "Transformer",
+   "cost_musd": 24.99
+  },
+  {
+   "site": "Golden Valley",
+   "issue_type": "Vegetation",
+   "cost_musd": 3.24
+  },
+  {
+   "site": "Great Lakes",
+   "issue_type": "Comms Outage",
+   "cost_musd": 1.19
+  },
+  {
+   "site": "Great Lakes",
+   "issue_type": "Inverter Fault",
+   "cost_musd": 16.82
+  },
+  {
+   "site": "Great Lakes",
+   "issue_type": "Soiling/Cleaning",
+   "cost_musd": 4.39
+  },
+  {
+   "site": "Great Lakes",
+   "issue_type": "String Fault",
+   "cost_musd": 5.19
+  },
+  {
+   "site": "Great Lakes",
+   "issue_type": "Tracker Failure",
+   "cost_musd": 7.4
+  },
+  {
+   "site": "Great Lakes",
+   "issue_type": "Transformer",
+   "cost_musd": 13.14
+  },
+  {
+   "site": "Great Lakes",
+   "issue_type": "Vegetation",
+   "cost_musd": 1.73
+  },
+  {
+   "site": "High Plains",
+   "issue_type": "Comms Outage",
+   "cost_musd": 1.83
+  },
+  {
+   "site": "High Plains",
+   "issue_type": "Inverter Fault",
+   "cost_musd": 26.56
+  },
+  {
+   "site": "High Plains",
+   "issue_type": "Soiling/Cleaning",
+   "cost_musd": 7.01
+  },
+  {
+   "site": "High Plains",
+   "issue_type": "String Fault",
+   "cost_musd": 8.04
+  },
+  {
+   "site": "High Plains",
+   "issue_type": "Tracker Failure",
+   "cost_musd": 11.7
+  },
+  {
+   "site": "High Plains",
+   "issue_type": "Transformer",
+   "cost_musd": 20.58
+  },
+  {
+   "site": "High Plains",
+   "issue_type": "Vegetation",
+   "cost_musd": 2.74
+  },
+  {
+   "site": "Lone Star",
+   "issue_type": "Comms Outage",
+   "cost_musd": 2.39
+  },
+  {
+   "site": "Lone Star",
+   "issue_type": "Inverter Fault",
+   "cost_musd": 58.69
+  },
+  {
+   "site": "Lone Star",
+   "issue_type": "Soiling/Cleaning",
+   "cost_musd": 9.02
+  },
+  {
+   "site": "Lone Star",
+   "issue_type": "String Fault",
+   "cost_musd": 10.7
+  },
+  {
+   "site": "Lone Star",
+   "issue_type": "Tracker Failure",
+   "cost_musd": 15.18
+  },
+  {
+   "site": "Lone Star",
+   "issue_type": "Transformer",
+   "cost_musd": 27.47
+  },
+  {
+   "site": "Lone Star",
+   "issue_type": "Vegetation",
+   "cost_musd": 3.67
+  },
+  {
+   "site": "Mesa Ridge",
+   "issue_type": "Comms Outage",
+   "cost_musd": 1.72
+  },
+  {
+   "site": "Mesa Ridge",
+   "issue_type": "Inverter Fault",
+   "cost_musd": 24.11
+  },
+  {
+   "site": "Mesa Ridge",
+   "issue_type": "Soiling/Cleaning",
+   "cost_musd": 6.4
+  },
+  {
+   "site": "Mesa Ridge",
+   "issue_type": "String Fault",
+   "cost_musd": 7.4
+  },
+  {
+   "site": "Mesa Ridge",
+   "issue_type": "Tracker Failure",
+   "cost_musd": 10.71
+  },
+  {
+   "site": "Mesa Ridge",
+   "issue_type": "Transformer",
+   "cost_musd": 18.66
+  },
+  {
+   "site": "Mesa Ridge",
+   "issue_type": "Vegetation",
+   "cost_musd": 2.59
+  },
+  {
+   "site": "Piedmont",
+   "issue_type": "Comms Outage",
+   "cost_musd": 1.21
+  },
+  {
+   "site": "Piedmont",
+   "issue_type": "Inverter Fault",
+   "cost_musd": 16.89
+  },
+  {
+   "site": "Piedmont",
+   "issue_type": "Soiling/Cleaning",
+   "cost_musd": 4.45
+  },
+  {
+   "site": "Piedmont",
+   "issue_type": "String Fault",
+   "cost_musd": 5.28
+  },
+  {
+   "site": "Piedmont",
+   "issue_type": "Tracker Failure",
+   "cost_musd": 7.46
+  },
+  {
+   "site": "Piedmont",
+   "issue_type": "Transformer",
+   "cost_musd": 13.13
+  },
+  {
+   "site": "Piedmont",
+   "issue_type": "Vegetation",
+   "cost_musd": 1.8
+  },
+  {
+   "site": "Prairie Wind",
+   "issue_type": "Comms Outage",
+   "cost_musd": 2.33
+  },
+  {
+   "site": "Prairie Wind",
+   "issue_type": "Inverter Fault",
+   "cost_musd": 33.96
+  },
+  {
+   "site": "Prairie Wind",
+   "issue_type": "Soiling/Cleaning",
+   "cost_musd": 8.79
+  },
+  {
+   "site": "Prairie Wind",
+   "issue_type": "String Fault",
+   "cost_musd": 10.64
+  },
+  {
+   "site": "Prairie Wind",
+   "issue_type": "Tracker Failure",
+   "cost_musd": 15.18
+  },
+  {
+   "site": "Prairie Wind",
+   "issue_type": "Transformer",
+   "cost_musd": 25.96
+  },
+  {
+   "site": "Prairie Wind",
+   "issue_type": "Vegetation",
+   "cost_musd": 3.5
+  },
+  {
+   "site": "Red Rock",
+   "issue_type": "Comms Outage",
+   "cost_musd": 1.55
+  },
+  {
+   "site": "Red Rock",
+   "issue_type": "Inverter Fault",
+   "cost_musd": 22.23
+  },
+  {
+   "site": "Red Rock",
+   "issue_type": "Soiling/Cleaning",
+   "cost_musd": 5.69
+  },
+  {
+   "site": "Red Rock",
+   "issue_type": "String Fault",
+   "cost_musd": 6.53
+  },
+  {
+   "site": "Red Rock",
+   "issue_type": "Tracker Failure",
+   "cost_musd": 9.56
+  },
+  {
+   "site": "Red Rock",
+   "issue_type": "Transformer",
+   "cost_musd": 17.32
+  },
+  {
+   "site": "Red Rock",
+   "issue_type": "Vegetation",
+   "cost_musd": 2.28
+  },
+  {
+   "site": "Sunshine Coast",
+   "issue_type": "Comms Outage",
+   "cost_musd": 1.71
+  },
+  {
+   "site": "Sunshine Coast",
+   "issue_type": "Inverter Fault",
+   "cost_musd": 24.68
+  },
+  {
+   "site": "Sunshine Coast",
+   "issue_type": "Soiling/Cleaning",
+   "cost_musd": 6.4
+  },
+  {
+   "site": "Sunshine Coast",
+   "issue_type": "String Fault",
+   "cost_musd": 7.45
+  },
+  {
+   "site": "Sunshine Coast",
+   "issue_type": "Tracker Failure",
+   "cost_musd": 10.64
+  },
+  {
+   "site": "Sunshine Coast",
+   "issue_type": "Transformer",
+   "cost_musd": 19.16
+  },
+  {
+   "site": "Sunshine Coast",
+   "issue_type": "Vegetation",
+   "cost_musd": 2.53
+  }
+ ],
+ "priority_by_issue": [
+  {
+   "issue_type": "Comms Outage",
+   "priority": "Critical",
+   "tickets": 3953,
+   "cost_musd": 2.84
+  },
+  {
+   "issue_type": "Comms Outage",
+   "priority": "High",
+   "tickets": 10759,
+   "cost_musd": 5.58
+  },
+  {
+   "issue_type": "Comms Outage",
+   "priority": "Low",
+   "tickets": 14614,
+   "cost_musd": 4.09
+  },
+  {
+   "issue_type": "Comms Outage",
+   "priority": "Medium",
+   "tickets": 19487,
+   "cost_musd": 7.79
+  },
+  {
+   "issue_type": "Inverter Fault",
+   "priority": "Critical",
+   "tickets": 7908,
+   "cost_musd": 45.57
+  },
+  {
+   "issue_type": "Inverter Fault",
+   "priority": "High",
+   "tickets": 22061,
+   "cost_musd": 91.65
+  },
+  {
+   "issue_type": "Inverter Fault",
+   "priority": "Low",
+   "tickets": 30090,
+   "cost_musd": 67.39
+  },
+  {
+   "issue_type": "Inverter Fault",
+   "priority": "Medium",
+   "tickets": 39929,
+   "cost_musd": 127.7
+  },
+  {
+   "issue_type": "Soiling/Cleaning",
+   "priority": "Critical",
+   "tickets": 9945,
+   "cost_musd": 10.74
+  },
+  {
+   "issue_type": "Soiling/Cleaning",
+   "priority": "High",
+   "tickets": 26773,
+   "cost_musd": 20.88
+  },
+  {
+   "issue_type": "Soiling/Cleaning",
+   "priority": "Low",
+   "tickets": 36254,
+   "cost_musd": 15.21
+  },
+  {
+   "issue_type": "Soiling/Cleaning",
+   "priority": "Medium",
+   "tickets": 48973,
+   "cost_musd": 29.37
+  },
+  {
+   "issue_type": "String Fault",
+   "priority": "Critical",
+   "tickets": 6154,
+   "cost_musd": 12.18
+  },
+  {
+   "issue_type": "String Fault",
+   "priority": "High",
+   "tickets": 17069,
+   "cost_musd": 24.43
+  },
+  {
+   "issue_type": "String Fault",
+   "priority": "Low",
+   "tickets": 23451,
+   "cost_musd": 18.06
+  },
+  {
+   "issue_type": "String Fault",
+   "priority": "Medium",
+   "tickets": 31556,
+   "cost_musd": 34.73
+  },
+  {
+   "issue_type": "Tracker Failure",
+   "priority": "Critical",
+   "tickets": 5358,
+   "cost_musd": 17.31
+  },
+  {
+   "issue_type": "Tracker Failure",
+   "priority": "High",
+   "tickets": 15197,
+   "cost_musd": 35.52
+  },
+  {
+   "issue_type": "Tracker Failure",
+   "priority": "Low",
+   "tickets": 20545,
+   "cost_musd": 25.9
+  },
+  {
+   "issue_type": "Tracker Failure",
+   "priority": "Medium",
+   "tickets": 27274,
+   "cost_musd": 49.12
+  },
+  {
+   "issue_type": "Transformer",
+   "priority": "Critical",
+   "tickets": 1927,
+   "cost_musd": 31.28
+  },
+  {
+   "issue_type": "Transformer",
+   "priority": "High",
+   "tickets": 5285,
+   "cost_musd": 61.85
+  },
+  {
+   "issue_type": "Transformer",
+   "priority": "Low",
+   "tickets": 7469,
+   "cost_musd": 47.03
+  },
+  {
+   "issue_type": "Transformer",
+   "priority": "Medium",
+   "tickets": 9739,
+   "cost_musd": 87.65
+  },
+  {
+   "issue_type": "Vegetation",
+   "priority": "Critical",
+   "tickets": 4747,
+   "cost_musd": 4.27
+  },
+  {
+   "issue_type": "Vegetation",
+   "priority": "High",
+   "tickets": 12859,
+   "cost_musd": 8.34
+  },
+  {
+   "issue_type": "Vegetation",
+   "priority": "Low",
+   "tickets": 17597,
+   "cost_musd": 6.14
+  },
+  {
+   "issue_type": "Vegetation",
+   "priority": "Medium",
+   "tickets": 23027,
+   "cost_musd": 11.52
+  }
+ ]
+}

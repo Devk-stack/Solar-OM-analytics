@@ -1,0 +1,29 @@
+issue_type,priority,tickets,cost_musd
+Comms Outage,Critical,3953,2.84
+Comms Outage,High,10759,5.58
+Comms Outage,Low,14614,4.09
+Comms Outage,Medium,19487,7.79
+Inverter Fault,Critical,7908,45.57
+Inverter Fault,High,22061,91.65
+Inverter Fault,Low,30090,67.39
+Inverter Fault,Medium,39929,127.7
+Soiling/Cleaning,Critical,9945,10.74
+Soiling/Cleaning,High,26773,20.88
+Soiling/Cleaning,Low,36254,15.21
+Soiling/Cleaning,Medium,48973,29.37
+String Fault,Critical,6154,12.18
+String Fault,High,17069,24.43
+String Fault,Low,23451,18.06
+String Fault,Medium,31556,34.73
+Tracker Failure,Critical,5358,17.31
+Tracker Failure,High,15197,35.52
+Tracker Failure,Low,20545,25.9
+Tracker Failure,Medium,27274,49.12
+Transformer,Critical,1927,31.28
+Transformer,High,5285,61.85
+Transformer,Low,7469,47.03
+Transformer,Medium,9739,87.65
+Vegetation,Critical,4747,4.27
+Vegetation,High,12859,8.34
+Vegetation,Low,17597,6.14
+Vegetation,Medium,23027,11.52

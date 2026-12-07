@@ -1,0 +1,85 @@
+site,issue_type,cost_musd
+Bayou Solar,Comms Outage,1.32
+Bayou Solar,Inverter Fault,20.03
+Bayou Solar,Soiling/Cleaning,5.15
+Bayou Solar,String Fault,6.11
+Bayou Solar,Tracker Failure,8.47
+Bayou Solar,Transformer,14.69
+Bayou Solar,Vegetation,2.0
+Blue Ridge,Comms Outage,1.04
+Blue Ridge,Inverter Fault,14.51
+Blue Ridge,Soiling/Cleaning,3.72
+Blue Ridge,String Fault,4.41
+Blue Ridge,Tracker Failure,6.31
+Blue Ridge,Transformer,11.62
+Blue Ridge,Vegetation,1.5
+Desert Sun,Comms Outage,1.8
+Desert Sun,Inverter Fault,43.17
+Desert Sun,Soiling/Cleaning,6.8
+Desert Sun,String Fault,7.97
+Desert Sun,Tracker Failure,11.5
+Desert Sun,Transformer,21.08
+Desert Sun,Vegetation,2.7
+Golden Valley,Comms Outage,2.2
+Golden Valley,Inverter Fault,30.68
+Golden Valley,Soiling/Cleaning,8.39
+Golden Valley,String Fault,9.69
+Golden Valley,Tracker Failure,13.75
+Golden Valley,Transformer,24.99
+Golden Valley,Vegetation,3.24
+Great Lakes,Comms Outage,1.19
+Great Lakes,Inverter Fault,16.82
+Great Lakes,Soiling/Cleaning,4.39
+Great Lakes,String Fault,5.19
+Great Lakes,Tracker Failure,7.4
+Great Lakes,Transformer,13.14
+Great Lakes,Vegetation,1.73
+High Plains,Comms Outage,1.83
+High Plains,Inverter Fault,26.56
+High Plains,Soiling/Cleaning,7.01
+High Plains,String Fault,8.04
+High Plains,Tracker Failure,11.7
+High Plains,Transformer,20.58
+High Plains,Vegetation,2.74
+Lone Star,Comms Outage,2.39
+Lone Star,Inverter Fault,58.69
+Lone Star,Soiling/Cleaning,9.02
+Lone Star,String Fault,10.7
+Lone Star,Tracker Failure,15.18
+Lone Star,Transformer,27.47
+Lone Star,Vegetation,3.67
+Mesa Ridge,Comms Outage,1.72
+Mesa Ridge,Inverter Fault,24.11
+Mesa Ridge,Soiling/Cleaning,6.4
+Mesa Ridge,String Fault,7.4
+Mesa Ridge,Tracker Failure,10.71
+Mesa Ridge,Transformer,18.66
+Mesa Ridge,Vegetation,2.59
+Piedmont,Comms Outage,1.21
+Piedmont,Inverter Fault,16.89
+Piedmont,Soiling/Cleaning,4.45
+Piedmont,String Fault,5.28
+Piedmont,Tracker Failure,7.46
+Piedmont,Transformer,13.13
+Piedmont,Vegetation,1.8
+Prairie Wind,Comms Outage,2.33
+Prairie Wind,Inverter Fault,33.96
+Prairie Wind,Soiling/Cleaning,8.79
+Prairie Wind,String Fault,10.64
+Prairie Wind,Tracker Failure,15.18
+Prairie Wind,Transformer,25.96
+Prairie Wind,Vegetation,3.5
+Red Rock,Comms Outage,1.55
+Red Rock,Inverter Fault,22.23
+Red Rock,Soiling/Cleaning,5.69
+Red Rock,String Fault,6.53
+Red Rock,Tracker Failure,9.56
+Red Rock,Transformer,17.32
+Red Rock,Vegetation,2.28
+Sunshine Coast,Comms Outage,1.71
+Sunshine Coast,Inverter Fault,24.68
+Sunshine Coast,Soiling/Cleaning,6.4
+Sunshine Coast,String Fault,7.45
+Sunshine Coast,Tracker Failure,10.64
+Sunshine Coast,Transformer,19.16
+Sunshine Coast,Vegetation,2.53
